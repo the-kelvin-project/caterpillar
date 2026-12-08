@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/jpg" href="../assets/images/icon.jpg">
+    <title>Caterpillar Generator  - The Kelvin Project</title>
+</head>
+
+<body class="randomgen">
+    <div class="header">
+        <header>
+            <a class="fakebutton" href="../home/index.html">home</a>
+            <a class="fakebutton" href="../kelvin/index.html">who is kelvin?</a>
+            <a class="fakebutton" href="../how2raise/index.html">how do i raise a caterpillar?</a>
+            <a class="fakebutton" href="../lepidictionary/index.html">lepidictionary</a>
+            <a class="fakebutton" href="../random/index.html">random caterpillar</a>
+            <a class="fakebutton" href="../changelog/index.html">changelog</a>
+        </header>
+    </div>
+    <h1>virginia caterpillar generator</h1>
+    <div class="searchy">
+        <label for="findhim">find a native caterpillar!</label>
+        <input type="text" id="findhim" name="query" placeholder="name, species, ID" required>
+        <button class="submitButton" onclick="getInput()">submit</button>
+        <dialog id="clarify">
+            <p class="dialogp"><strong>we found more than one match! which of these did you mean?</strong></p>
+            <select id="select"></select>
+            <button id="confirm">confirm</button>
+        </dialog>
+    </div>
+    <button id="randButton" onclick="pickRandom()"><span class="buttonText">random</span></button>
+    <div class="randomized">
+        <div class="wordsAtTheTop">
+            <p class="names"><span id="common">Placeholder</span> <span id="latin">(Placius holderius)</span></p>
+        </div>
+        <br>
+        <div class="facts">
+            <div class="randomimage">
+                <img id="catImg" src="../assets/images/rndgenimg/nope.jpg" title="image unavailable">
+                <figcaption id="title1">N/A</figcaption>
+                <img id="btfImg" src="../assets/images/rndgenimg/nope.jpg" title="image unavailable">
+                <figcaption id="title2">N/A</figcaption>
+            </div>
+            <div class="midcolumn">
+                <div class="yappety">
+                    <h2>fun fact:</h2>
+                    <p id="fact">press the "new caterpillar" button or enter a caterpillar ID in the box!</p>
+                </div>
+                <p class="idnumber">caterpillar ID: <span id="id">unavailable</span></p>
+                <div class="furtherreading">
+                    <p>further reading:</p>
+                    <a href='https://www.bugguide.net/node/view/57' target="_blank">bugguide.net</a>
+                    <br>
+                    <a href='https://en.wikipedia.org/wiki/Lepidoptera' target="_blank">wikipedia.org</a>
+                    <br>
+                    <a href='https://butterfliesandmoths.org' target="_blank">BAMONA</a>
+                </div>
+                <p class="disclaimer">this site does not contain everything there is about these caterpillars. some
+                    information may be incorrect. there may simply be limited information about some species as well.
+                    check the homepage for my email information if you have something to tell me!
+                </p>
+            </div>
+            <div class="rightcolumn">
+                <div class="infotable">
+                    <table>
+                        <tr>
+                            <td class="left">danger 0-10</td>
+                            <td id="danger">0</td>
+                        </tr>
+                        <tr>
+                            <td class="left">diet</td>
+                            <td id="diet">N/A</td>
+                        </tr>
+                        <tr>
+                            <td class="left">will it kill a mature host plant?</td>
+                            <td id="hongry">N/A</td>
+                        </tr>
+                        <tr>
+                            <td class="left">seasons of activity</td>
+                            <td id="season">N/A</td>
+                        </tr>
+                        <tr>
+                            <td class="left">duration as caterpillar</td>
+                            <td id="catTime">N/A</td>
+                        </tr>
+                        <tr>
+                            <td class="left">duration of pupation</td>
+                            <td id="chrysTime">N/A</td>
+                        </tr>
+                        <tr>
+                            <td class="left">overwinters as?</td>
+                            <td id="winter">N/A</td>
+                        </tr>
+                        <tr>
+                            <td class="left">caterpillar length (inches)</td>
+                            <td id="longth">0</td>
+                        </tr>
+                        <tr>
+                            <td class="left">wingspan (inches)</td>
+                            <td id="wingspan">0</td>
+                        </tr>
+                        <tr>
+                            <td class="left">has goob seen it?</td>
+                            <td id="seen">N/A</td>
+                        </tr>
+                    </table>
+                </div>
+                <p class="howmany">a round of applause for goob, who has indexed <span id=totalCats></span> total
+                    caterpillars!</p>
+            </div>
+        </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div class="footer">
+        <img class="logo" src="../assets/images/logo.png"
+            alt='the devs logo. a monarch caterpillar with one short tentacle says "FEED ME!" below is the words "THE KELVIN PROJECT"'>
+        <script src="./logic.js" defer></script>
+    </div>
+</body>
+
+</html>
