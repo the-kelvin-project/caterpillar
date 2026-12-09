@@ -229,12 +229,12 @@ footer {
 .halfdivL {
     border-radius: 20px;
     text-align: center;
-    width: 42vw;
+    width: 40vw;
     vertical-align: top;
     padding: 1vh 1vw;
-    margin: 1vh 2vw;
+    margin: 1vh 3vw;
     display: inline-block;
-    align-content: center;
+    align-items: center;
     background-color: rgb(248, 235, 164);
     border: 5px solid rgb(11, 93, 8);
 }
@@ -283,10 +283,6 @@ footer {
 .halfdivL h2 {
     font-size: xx-large;
     font-family: 'Groovy';
-}
-
-.halfdivL {
-    margin-left: 1.5vw;
 }
 
 .BigWow {
