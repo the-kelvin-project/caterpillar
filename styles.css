@@ -239,7 +239,7 @@ footer {
     border: 5px solid rgb(11, 93, 8);
 }
 
-.normaldiv *,{
+.normaldiv * {
     font-style: normal;
     padding: 0 8vw;
 }
