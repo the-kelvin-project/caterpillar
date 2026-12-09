@@ -223,6 +223,7 @@ footer {
 .normaldiv * {
     font-style: normal;
     padding: 0 8vw;
+    font-size: 1vw;
 }
 
 .halfdivR,
@@ -281,13 +282,13 @@ footer {
 .normaldiv h2,
 .halfdivR h2,
 .halfdivL h2 {
-    font-size: xx-large;
+    font-size: 2vw;
     font-family: 'Groovy';
 }
 
 .BigWow {
     font-style: italic;
-    font-size: x-large;
+    font-size: 1.5vw;
 }
 
 #glossary {
