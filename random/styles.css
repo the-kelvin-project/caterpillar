@@ -1,52 +1,62 @@
-
 * {
     font-family: 'Paragraph', 'Consolas', 'Courier New', Courier, monospace;
-    color:rgb(11, 93, 8);
-    font-size: medium;
+    color: rgb(11, 93, 8);
+    font-size: large;
     cursor: url('../assets/images/cursor.PNG'), pointer;
 }
+
 h1 {
-  font-family: 'Groovy', Arial, Helvetica, sans-serif; 
-  font-size: 75px;
-  margin: 2%;
-  text-align: center;
-  pointer-events: none;
+    font-family: 'Groovy', Arial, Helvetica, sans-serif;
+    font-size: 75px;
+    margin: 2%;
+    text-align: center;
+    pointer-events: none;
 }
+
 h2 {
     font-weight: normal;
     pointer-events: none;
 }
+
 p {
     font-style: italic;
     pointer-events: none;
 }
+
 a {
     cursor: url('../assets/images/hover.PNG'), pointer;
 }
+
 body {
     background-image: url('../assets/images/bg.jpg');
     background-repeat: repeat;
     background-size: 15%;
     overflow-x: hidden;
 }
-image, video, iframe {
+
+image,
+video,
+iframe {
     max-width: 100%;
     height: auto;
 }
-button, button * {
+
+button,
+button * {
     display: inline-flex;
     background-color: rgb(248, 235, 164);
-    font-size: x-large;
+    font-size: xx-large;
     font-weight: bold;
     border-radius: 15px;
     text-align: center;
-    float:right;
+    float: right;
     white-space: nowrap;
     border: 4px rgb(11, 93, 8) solid;
     transition: 0.1s cubic-bezier(0.075, 0.82, 0.165, 1);
     margin-right: 2%;
     cursor: url('../assets/images/hover.PNG'), pointer;
-} 
+}
+
 header {
     background-color: rgb(248, 235, 164);
     text-align: center;
@@ -57,11 +67,13 @@ header {
     overflow-x: auto;
     border: 4px solid rgb(11, 93, 8);
 }
+
 .header div {
     background-color: rgb(248, 235, 164);
     padding: 2.5%;
 }
-header .fakebutton{
+
+header .fakebutton {
     border: 2px rgb(11, 93, 8) solid;
     width: 100%;
     padding: 1vh 1vw;
@@ -70,9 +82,11 @@ header .fakebutton{
     text-align: center;
     background-color: rgb(248, 235, 164);
 }
+
 button:hover {
     transform: scale(1.1);
 }
+
 .furtherreading {
     border: 4px rgb(11, 93, 8) solid;
     border-radius: 20px;
@@ -82,25 +96,32 @@ button:hover {
     margin: 2vh 0vw;
     width: 98%;
 }
+
 .furtherreading p {
     margin: 0;
-    font-size: small;
+    font-size: medium;
 }
+
 .furtherreading a {
     color: rgb(86, 194, 82);
     text-align: center;
-    font-size: small;
+    font-size: medium;
 }
+
 button:active {
     transform: scaleX(0.9) scaleY(0.8);
 }
+
 .fakebutton:hover {
     transform: scale(1.1);
 }
+
 .fakebutton:active {
     transform: scaleX(0.9) scaleY(0.8);
 }
-.fakebutton, .fakebutton p {
+
+.fakebutton,
+.fakebutton p {
     height: max-content;
     width: max-content;
     padding: 1%;
@@ -110,13 +131,14 @@ button:active {
     vertical-align: bottom;
     white-space: nowrap;
     background-color: rgb(248, 235, 164);
-    border:rgb(11, 93, 8) solid 2px;
+    border: rgb(11, 93, 8) solid 2px;
     border-radius: 20px;
     text-decoration: none;
     transition: 0.1s cubic-bezier(0.34, 1.56, 0.64, 1);
     transform: scale(1);
-    cursor: url('../assets/images/hover.PNG'), pointer; 
+    cursor: url('../assets/images/hover.PNG'), pointer;
 }
+
 .logo {
     background-color: none;
     background: none;
@@ -124,16 +146,16 @@ button:active {
     border-radius: 0px;
     padding: 2% 0 0 0;
     margin: 5% 1% 0 0;
-    width: 10vw;
+    width: 30vh;
     height: auto;
-    align-content:space-around;
+    align-content: space-around;
     pointer-events: none;
     display: flex;
-    float:right;
+    float: right;
     background: none;
     border: none;
-} 
-  
+}
+
 .searchy {
     margin: 1%;
     margin-left: auto;
@@ -144,35 +166,42 @@ button:active {
     align-items: center;
     height: fit-content;
 }
+
 .submitButton {
     width: 7vw;
     display: block;
+    height: 100%;
     text-align: center;
     align-items: center;
-    font-size: medium;
+    font-size: 1vw;
     font-weight: normal;
     white-space: normal;
     text-wrap: wrap;
     overflow-wrap: break-word;
 }
+
+
 .searchy div {
     width: 30vw;
 }
-dialog *{
-    font-size: larger;
+
+dialog * {
+    font-size: x-large;
     font-weight: normal;
     font-style: normal;
     background-color: rgb(248, 235, 164);
     color: rgb(11, 93, 8);
     border-radius: 20px;
 }
+
 .randButton {
     width: 20vw;
-    font-size: 2vw;
+    font-size: 6vw;
     white-space: normal;
     text-wrap: wrap;
     overflow-wrap: break-word;
 }
+
 .dialogp {
     padding: 5% 0 5% 0;
     margin: 0;
@@ -180,15 +209,21 @@ dialog *{
     border-radius: 0;
     background-color: 0;
 }
-select, option {
+
+select,
+option {
     font-style: oblique;
-    font-size: medium;
+    font-size: large;
     cursor: url('../assets/images/hover.PNG');
 }
-dialog, dialog button, select {
+
+dialog,
+dialog button,
+select {
     border: 4px solid rgb(11, 93, 8);
     background-color: rgb(248, 235, 164);
 }
+
 .searchy input {
     border: 4px solid rgb(11, 93, 8);
     background-color: rgb(248, 235, 164);
@@ -197,15 +232,18 @@ dialog, dialog button, select {
     text-align: center;
     cursor: url('../assets/images/text.PNG'), text;
 }
+
 .searchy label {
-    text-align:center;
+    text-align: center;
     align-self: center;
     display: block;
 }
+
 .searchy::placeholder {
     color: rgb(86, 194, 82);
     text-align: center;
 }
+
 .wordsAtTheTop {
     margin: auto;
     padding: 0 1vw 0 1vw;
@@ -215,22 +253,26 @@ dialog, dialog button, select {
     width: 25vw;
     height: min-content;
 }
+
 .wordsAtTheTop * {
     display: inline-block;
 }
+
 .submit {
     display: block;
     float: left;
     margin: 5vh 0 0 2vw;
 }
+
 .submit .fakebutton {
     padding: 5%;
     border: 4px solid rgb(11, 93, 8);
-    font-size: large;
+    font-size: larger;
 }
+
 figCaption {
     background-color: rgb(248, 235, 164);
-    font-size: small;
+    font-size: medium;
     border-radius: 0 0 20px 20px;
     width: 28vw;
     height: 5%;
@@ -239,14 +281,17 @@ figCaption {
     margin: -1% 2vw 2vh 0;
     color: rgb(86, 194, 82);
     word-break: break-all;
-    padding: 1vh 1vw;  
+    padding: 1vh 1vw;
 }
+
 #common {
     font-weight: bold;
 }
-.buttonText{
+
+.buttonText {
     border: 0;
 }
+
 .facts {
     display: grid;
     grid-template-columns: 30vw 30vw 30vw;
@@ -255,11 +300,13 @@ figCaption {
     justify-content: space-between;
     margin: 0 2vw 0 2vw;
 }
+
 .randomimage {
-    display:flex;
+    display: flex;
     flex-direction: column;
     margin: 0 0 5vh 0;
 }
+
 .randomimage img {
     width: 100%;
     max-height: 40%;
@@ -269,7 +316,10 @@ figCaption {
     overflow-y: auto;
     background-color: rgb(248, 235, 164);
 }
-.yappety, .idnumber, .disclaimer{
+
+.yappety,
+.idnumber,
+.disclaimer {
     margin: 0;
     background-color: rgb(248, 235, 164);
     min-width: 0;
@@ -280,27 +330,33 @@ figCaption {
     border-radius: 20px;
     text-align: center;
 }
+
 .yappety {
     border-radius: 20px 20px 20px 0;
     height: max-content;
     overflow-y: auto;
 }
-#fact, .midcolumn h2 {
+
+#fact,
+.midcolumn h2 {
     margin: 5%;
 }
+
 #fact {
     margin-bottom: 5%;
 }
+
 .infotable {
     min-height: 0;
-    height:fit-content;
+    height: fit-content;
     max-width: 30vw;
-    overflow-y:auto;
+    overflow-y: auto;
     border: 0;
     margin: 0;
     border-radius: 20px;
     border: 4px rgb(11, 93, 8) solid;
 }
+
 table {
     width: 100%;
     height: 68%;
@@ -309,6 +365,7 @@ table {
     border-style: hidden;
     overflow-y: auto;
 }
+
 td {
     padding: 0.1vh 0.5vw;
     height: min-content;
@@ -316,13 +373,16 @@ td {
     border: 4px rgb(86, 194, 82) solid;
     word-break: keep-all;
 }
+
 .left {
     max-width: 25vw;
 }
+
 .midcolumn h2 {
     font-size: xx-large;
-    font-family: 'Groovy', Arial, Helvetica, sans-serif; 
+    font-family: 'Groovy', Arial, Helvetica, sans-serif;
 }
+
 .idnumber {
     text-align: left;
     color: rgb(86, 194, 82);
@@ -331,23 +391,27 @@ td {
     width: max-content;
     padding: 0.1vh 1vw;
 }
+
 #id {
     color: rgb(86, 194, 82);
 }
+
 .disclaimer {
     background-color: rgb(248, 235, 164);
     border: 4px rgb(11, 93, 8) solid;
     border-radius: 20px;
     height: max-content;
     overflow-y: auto;
-    font-size: small;
+    font-size: medium;
     padding: 1%;
     margin-top: 2vh;
 }
+
 .disclaimer a {
-    font-size: small;
+    font-size: medium;
     color: rgb(86, 194, 82);
 }
+
 .howmany {
     border: 4px rgb(11, 93, 8) solid;
     border-radius: 20px;
@@ -355,14 +419,19 @@ td {
     padding: 0 2%;
     height: max-content;
 }
+
 #totalCats {
     color: rgb(86, 194, 82);
 }
-/*hippie*/ @font-face {
-  font-family: 'Groovy';
-  src: url('../assets/KeeponTruckin.ttf') format('truetype');
+
+/*hippie*/
+@font-face {
+    font-family: 'Groovy';
+    src: url('../assets/KeeponTruckin.ttf') format('truetype');
 }
-/*paragraph*/@font-face {
-  font-family: 'Paragraph';
-  src: url('../assets/OpenDyslexic-Regular.otf') format('opentype');
+
+/*paragraph*/
+@font-face {
+    font-family: 'Paragraph';
+    src: url('../assets/OpenDyslexic-Regular.otf') format('opentype');
 }
