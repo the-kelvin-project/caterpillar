@@ -185,8 +185,9 @@ button:active {
     width: 30vw;
 }
 
+
 dialog * {
-    font-size: x-large;
+    fonts-size: x-large;
     font-weight: normal;
     font-style: normal;
     background-color: rgb(248, 235, 164);
