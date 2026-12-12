@@ -172,7 +172,7 @@ footer {
 }
 
 #survey:hover {
-    transform: scale(1.5);
+    transform: scale(1.4);
     border-color: rgb(248, 235, 164);
     color: rgb(248, 235, 164);
     background-color: rgb(86, 194, 82);
