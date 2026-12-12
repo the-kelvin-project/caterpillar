@@ -163,6 +163,7 @@ footer {
     color: rgb(86, 194, 82);
     border: 5px solid rgb(86, 194, 82);
     display: block;
+    margin: 5vh 5vw;
     font-size: larger;
     margin: 0 auto;
     align-self: center;
@@ -213,13 +214,19 @@ footer {
     margin-top: 0;
 }
 
+.gridstuff {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5vw;
+    margin: 0vh 2vw;
+    max-width: 100%;
+}
+
 .normaldiv {
     border-radius: 20px;
     text-align: center;
     padding: 2%;
-    margin: 2% 10% 2% 10%;
-    display: block;
-    align-content: center;
+    grid-column: 1 / -1;
     background-color: rgb(248, 235, 164);
     border: 5px solid rgb(11, 93, 8);
 }
@@ -230,25 +237,20 @@ footer {
     font-size: 2.5vh;
 }
 
-.halfdivR,
-.halfdivL {
+.halfdiv {
     border-radius: 20px;
     text-align: center;
-    width: 40vw;
     vertical-align: top;
     padding: 1vh 1vw;
-    margin: 1vh 3vw;
-    display: inline-block;
-    align-items: center;
     background-color: rgb(248, 235, 164);
     border: 5px solid rgb(11, 93, 8);
 }
 
-.halfdivL *,
-.halfdivR * {
+.halfdiv * {
     font-style: normal;
-    padding: 0 8vw;
+    padding: 0 1vw;
     font-size: 3vh;
+    display: block;
 }
 
 .normaldiv b {
@@ -267,21 +269,37 @@ footer {
     font-style: italic;
     color: rgb(86, 194, 82);
 }
+#email {
+    word-break: break-all;
+    padding: 0;
+}
+
+.normaldiv ul,
+.normaldiv ul,
+.halfdiv ul,
+.halfdiv ol {
+    margin-right: 0;
+    margin: 5%
+}
 
 .normaldiv ul li,
 .normaldiv ul li,
-.halfdivR ul li,
-.halfdivR ol li,
-.halfdivL ul li,
-.halfdivL ol li {
-    padding: 0 1%;
-    margin: 0;
+.halfdiv ul li,
+.halfdiv ol li {
+    font-style: italic;
+    display: list-item;
     text-align: left;
+    margin-left: 0;
+}
+
+@media (max-width: 768px) {
+    .halfdiv {
+        grid-column: 1 / -1;
+    }
 }
 
 .normaldiv h2,
-.halfdivR h2,
-.halfdivL h2 {
+.halfdiv h2 {
     font-size: 4vh;
     font-family: 'Groovy';
 }

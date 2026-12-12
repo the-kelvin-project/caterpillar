@@ -34,13 +34,6 @@ body {
     overflow-x: hidden;
 }
 
-image,
-video,
-iframe {
-    max-width: 100%;
-    height: auto;
-}
-
 button,
 button * {
     display: inline-flex;
@@ -93,8 +86,8 @@ button:hover {
     background-color: rgb(248, 235, 164);
     display: block;
     padding: 2%;
-    margin: 2vh 0vw;
-    width: 98%;
+    margin: 2vh 0;
+    width: 94%;
 }
 
 .furtherreading p {
@@ -167,17 +160,19 @@ button:active {
     height: fit-content;
 }
 
+#findhim {
+    height: 4vh;
+}
+
 .submitButton {
-    width: 7vw;
+    width: fit-content;
+    height: 5vh;
+    border-radius: 20px;
     display: block;
-    height: 100%;
+    margin: 0;
     text-align: center;
-    align-items: center;
-    font-size: 1vw;
+    font-size: 2vh;
     font-weight: normal;
-    white-space: normal;
-    text-wrap: wrap;
-    overflow-wrap: break-word;
 }
 
 
@@ -195,14 +190,11 @@ dialog * {
     border-radius: 20px;
 }
 
-
-#email {
-    word-break: break-all;
-}
-
 .randButton {
     width: 20vw;
     font-size: 6vw;
+    color: rgb(86, 194, 82);
+    margin-bottom: 3vh;
     white-space: normal;
     text-wrap: wrap;
     overflow-wrap: break-word;
@@ -252,16 +244,18 @@ select {
 
 .wordsAtTheTop {
     margin: auto;
-    padding: 0 1vw 0 1vw;
+    padding: 1vh 1vw;
+    width: 50%;
     text-align: center;
     background-color: rgb(248, 235, 164);
     border-radius: 20px;
-    width: 25vw;
     height: min-content;
 }
 
 .wordsAtTheTop * {
     display: inline-block;
+    padding:0;
+    margin:0;
 }
 
 .submit {
@@ -273,14 +267,13 @@ select {
 .submit .fakebutton {
     padding: 5%;
     border: 4px solid rgb(11, 93, 8);
-    font-size: larger;
 }
 
 figCaption {
     background-color: rgb(248, 235, 164);
     font-size: medium;
     border-radius: 0 0 20px 20px;
-    width: 28vw;
+    width: fit-content;
     height: 5%;
     overflow-y: auto;
     border: 4px rgb(11, 93, 8) solid;
@@ -300,22 +293,37 @@ figCaption {
 
 .facts {
     display: grid;
-    grid-template-columns: 30vw 30vw 30vw;
-    grid-template-rows: 100vh;
-    height: 60vh;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2vw;
+    max-width: 100%;
     justify-content: space-between;
-    margin: 0 2vw 0 2vw;
+    margin: 0 2vw;
+} 
+
+.leftcolumn, .midcolumn, .rightcolumn {
+        width: 100%;
 }
 
-.randomimage {
+@media (max-width: 768px) {
+    .leftcolumn, .midcolumn, .rightcolumn {
+        grid-column: 1 / -1;
+    }
+}
+
+.leftcolumn {
     display: flex;
     flex-direction: column;
-    margin: 0 0 5vh 0;
+    margin-bottom: 5vh;
+    width: 98%;
 }
 
-.randomimage img {
+.leftcolumn figCaption{
+    width: 96%;
+    padding: 2%;
+}
+
+.leftcolumn img {
     width: 100%;
-    max-height: 40%;
     object-fit: cover;
     border: 4px rgb(11, 93, 8) solid;
     border-radius: 20px 20px 0 0;
@@ -330,7 +338,7 @@ figCaption {
     background-color: rgb(248, 235, 164);
     min-width: 0;
     min-height: 0;
-    width: 100%;
+    width: 98%;
     height: fit-content;
     border: 4px rgb(11, 93, 8) solid;
     border-radius: 20px;
@@ -343,10 +351,6 @@ figCaption {
     overflow-y: auto;
 }
 
-#fact,
-.midcolumn h2 {
-    margin: 5%;
-}
 
 #fact {
     margin-bottom: 5%;
@@ -355,7 +359,6 @@ figCaption {
 .infotable {
     min-height: 0;
     height: fit-content;
-    max-width: 30vw;
     overflow-y: auto;
     border: 0;
     margin: 0;
@@ -365,8 +368,6 @@ figCaption {
 
 table {
     width: 100%;
-    height: 68%;
-    max-height: 68%;
     border-collapse: collapse;
     border-style: hidden;
     overflow-y: auto;
@@ -409,6 +410,7 @@ td {
     height: max-content;
     overflow-y: auto;
     font-size: medium;
+    width: 96%;
     padding: 1%;
     margin-top: 2vh;
 }
